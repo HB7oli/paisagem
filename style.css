@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgb(39, 126, 172);
+}
+.caixa{
+    width: 880px;
+    height: 850px;
+    border: 2px solid #000;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    flex-direction: column;
+    background-color: rgb(43, 219, 199);
+}
+img{
+    width: 700px;
+    height: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+p{
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4484c7;
+    color: white;
+    cursor: pointer;
+}
